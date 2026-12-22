@@ -1,65 +1,64 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Bike Parts</title>
+	<title>Bike Parts - Upgrade Your Ride</title>
 	<link rel="stylesheet" type="text/css" href="style.css">
 
+	<!-- Google Fonts -->
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&display=swap" rel="stylesheet">
-
-
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-	<div class="navbar">
-		
+	<!-- Navigation Bar -->
+	<header class="navbar">
 		<div class="logo">
-			<img src="logo.png" class="image">
+			<img src="logo.png" alt="Bike Parts Logo" class="logo-img">
 		</div>
 
-		<div class="menu">
+		<nav class="menu">
 			<ul>
-				<li><a href="/">Home</a></li>
+				<li><a href="/" class="active">Home</a></li>
 				<li><a href="/about">About</a></li>
-				<li><a href="/products">Product</a></li>
+				<li><a href="/products">Products</a></li>
 				<li><a href="/shop">Shop</a></li>
 				<li><a href="/services">Services</a></li>
 				<li><a href="/blog">Blog</a></li>
 			</ul>
-		</div>
+		</nav>
 
 		<div class="search">
-			<input type="text" name="search" class="search-box" placeholder="Search here...">
+			<input type="text" name="search" class="search-box" placeholder="Search parts...">
 		</div>
-	</div>
+	</header>
 
-	<div class="hero">
-		
-		<div class="text">
-			<h4 class="t1">INTUTIVE SUER EXPEIRIENCE</h4>
+	<!-- Hero Section -->
+	<section class="hero">
+		<div class="hero-content">
+			<span class="badge">INTUITIVE USER EXPERIENCE</span>
 			
-			<span class="t2">
-				Rank Your Site At<br>Top From Other
-			</span>
+			<h1 class="hero-title">
+				Rank Your Ride At<br><span>Top From Others</span>
+			</h1>
 			
-			<span class="t3">
-				<br>We are creating targeted SEO stratergies,rich minimise your<br>website's protection, reusing in maximum coding exposer.<br>
-			</span>
+			<p class="hero-desc">
+				We provide high-performance bike parts and targeted upgrades to maximize your bike's durability, speed, and road presence.
+			</p>
 
-			<input class="btn" type="submit" name="get" value="Get Started">
+			<div class="hero-buttons">
+				<button class="btn-primary" type="button">Get Started</button>
+				<button class="btn-secondary" type="button">Explore Shop</button>
+			</div>
 		</div>
 
-		<div class="heroImage">
-			<img class="heroLogo" src="hero.png">
+		<div class="hero-image-container">
+			<div class="glow-circle"></div>
+			<img class="hero-img" src="hero.png" alt="Performance Bike Parts">
 		</div>
-
-	</div>
-
-
+	</section>
 
 </body>
 </html>
