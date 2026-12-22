@@ -1,0 +1,98 @@
+*{
+	padding: 0;
+	margin: 0;
+	font-family: "Open Sans", sans-serif;
+}
+body{
+	margin-right: 150px;
+	margin-left: 150px;
+	background-color: #FED41A;
+}
+.navbar{
+	margin-top:25px ;
+	padding-top: 10PX;
+	padding-left: 25PX;
+	padding-right: 25PX;
+	box-shadow: 0 1px 0 0 #00000080;
+	background-color: white;
+	height: 50px;
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	border-radius: 10px;
+}
+.logo{
+	height: 40px;
+	width: auto;
+}
+.image{
+	height: 40px;
+	width: auto;
+}
+.menu ul li{
+	text-decoration: none;
+	margin-right: 40px;
+}
+
+.menu ul li a{
+	text-decoration: none;
+	color: black;
+}
+
+.menu ul li a:hover{
+	color: #39AC00;
+	font-weight: bold;
+	transition: 0.3s;
+}
+
+.menu ul{
+	list-style: none;
+	display: flex;
+}
+
+.search-box{
+	width: 200px;
+	border: none;
+}
+
+.t1{
+	color: white;
+}
+
+.t2{
+	font-size: 60px;
+	font-weight: bold;
+	line-height: 40px;
+	color: white;
+}
+
+
+.btn{
+	width: 120px;
+	height: 40px;
+	border-radius: 20px;
+	border: none;
+	/*background:linear-gradient(to right,#FE8504,#F8EFE3);*/
+	background-color: #FE8504;
+	color: white;
+	font-weight: bold;
+}
+
+.hero{
+	display: flex;
+	justify-content: space-between;
+	margin-top: 100px;
+}
+.text{
+	width: 55%;
+	padding-top: 100px;
+
+}
+.heroImage{
+	width: 45%;
+}
+.heroLogo{
+	width: 500px;
+	height: auto;
+}
